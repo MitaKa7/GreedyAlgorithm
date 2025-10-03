@@ -1,2 +1,2 @@
 # GreedyAlgorithm
-GreedyAlgorith exaample with money nominals
+GreedyAlgorith example with money nominals
